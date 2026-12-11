@@ -23,7 +23,8 @@ for f in "$GRIBS"/*.grib2; do
 done
 
 # Download buoy data
-for id in 46236 46239; do
+# NOTE: buoy 46239 offline as of 2026/12/10
+for id in 46236; do
     uv run -m wavey2.apps.download_buoy "$id" --out-dir "$DATA"
 done
 
